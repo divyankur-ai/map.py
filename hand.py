@@ -1,0 +1,10 @@
+bookx = [10,11,12]
+booky = [13,14,15]
+result = map(lambda x, y: x + y, bookx, booky)
+print("add list")
+word = [10,11,12,13,14,15]
+def sq(n):
+    return n*n
+letter = list(map(sq, bookx))
+print("letter list")
+print(letter)
